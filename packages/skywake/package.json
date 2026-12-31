@@ -59,9 +59,9 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.17.0",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "@skywake/sdk": "workspace:*",
-    "just-bash": "^3.6.0",
+    "just-bash": "^3.6.5",
     "zod": "^4.6.7"
   },
   "peerDependencies": {
